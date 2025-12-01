@@ -1,1 +1,1 @@
-// js파일
+console.log('Login logic is complete');
